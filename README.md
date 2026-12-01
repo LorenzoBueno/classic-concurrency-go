@@ -1,6 +1,6 @@
 # Classic Concurrency Problems in Go
 
-Assignment T1 for **FPPD – Fundamentals of Parallel and Distributed Processing** (98713-04).
+Assignment T1 for **FPPD – Fundamentals of Parallel and Distributed Processing**
 
 This repository contains two independent Go programs that solve classic synchronization problems using goroutines, channels, `select`, and counting semaphores, together with an analysis of deadlock, starvation, and fairness based on execution data.
 
